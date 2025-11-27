@@ -1,0 +1,162 @@
+[
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 1,
+        "fields": {
+            "tipo_vehiculo": "Citycar",
+            "descripcion_tipo_vehiculo": "Coche compacto para manejar por la ciudad de forma funcional y económica. No es muy ágil en carretera por tener un motor entre 800cc y 1200cc. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 2,
+        "fields": {
+            "tipo_vehiculo": "Sedán",
+            "descripcion_tipo_vehiculo": "Vehículo de entre 3 y 5 puertas con un maletero separado, que puee variar en volumen entre 400L y 500L. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 3,
+        "fields": {
+            "tipo_vehiculo": "Hatchback",
+            "descripcion_tipo_vehiculo": "Coche compacto con un portón trasero que incluye la ventana trasera y da acceso al maletero. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 4,
+        "fields": {
+            "tipo_vehiculo": "SUV (Sport Utility Vehicle)",
+            "descripcion_tipo_vehiculo": "Vehículo con diseño robusto, alto y espacioso, ideal para terrenos más irregulares. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 5,
+        "fields": {
+            "tipo_vehiculo": "Crossover",
+            "descripcion_tipo_vehiculo": "Combina las características de un SUV con las de un automóvil de pasajeros, ofreciendo una mayor altura que un coche normal. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 6,
+        "fields": {
+            "tipo_vehiculo": "Coupé",
+            "descripcion_tipo_vehiculo": "De dos puertas y con un diseño más deportivo y aerodinámico. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 7,
+        "fields": {
+            "tipo_vehiculo": "Station Wagon",
+            "descripcion_tipo_vehiculo": "También conocido como familiar, se caracteriza por un maletero más largo y espacioso. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 8,
+        "fields": {
+            "tipo_vehiculo": "Camioneta/Pick-up",
+            "descripcion_tipo_vehiculo": "Camioneta con una cabina de pasajeros y una plataforma de carga descubierta en la parte trasera. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 9,
+        "fields": {
+            "tipo_vehiculo": "Minivan/Monovolumen",
+            "descripcion_tipo_vehiculo": "Vehículo diseñado para transportar a familias grandes, con mucho espacio interior. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 10,
+        "fields": {
+            "tipo_vehiculo": "Convertible",
+            "descripcion_tipo_vehiculo": "Vehículo con techo retráctil o plegable. ",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 11,
+        "fields": {
+            "tipo_vehiculo": "Categoría N1",
+            "descripcion_tipo_vehiculo": "Vehículos de hasta 3.5 toneladas para transporte de mercancías.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 12,
+        "fields": {
+            "tipo_vehiculo": "Categoría N2",
+            "descripcion_tipo_vehiculo": "De más de 3.5 hasta 12 toneladas para transporte de mercancías.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 13,
+        "fields": {
+            "tipo_vehiculo": "Categoría N3",
+            "descripcion_tipo_vehiculo": "De más de 12 toneladas para transporte de mercancías.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 14,
+        "fields": {
+            "tipo_vehiculo": "Categoría M1",
+            "descripcion_tipo_vehiculo": "Vehículos de hasta 9 asientos (incluido el conductor) para transporte de pasajeros.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 15,
+        "fields": {
+            "tipo_vehiculo": "Categoría M2",
+            "descripcion_tipo_vehiculo": "De más de 9 asientos y peso bruto de hasta 5 toneladas para transporte de pasajeros.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipovehiculo",
+        "pk": 16,
+        "fields": {
+            "tipo_vehiculo": "Categoría M3",
+            "descripcion_tipo_vehiculo": "De más de 9 asientos y peso bruto mayor a 5 toneladas para transporte de pasajeros.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    }
+]

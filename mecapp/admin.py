@@ -1,0 +1,49 @@
+from django.contrib import admin
+from .models import (
+    TipoDireccion,
+    Comuna,
+    Direccion,
+    Taller,
+    TipoMecanico,
+    Mecanico,
+    MecanicoTaller,
+    Cliente,
+    Combustible,
+    Marca,
+    Modelo,
+    TipoVehiculo,
+    Vehiculo,
+    VehiculoCliente,
+    EstadoReparacion,
+    Reparacion,
+    DetalleReparacion,
+    Proveedor,
+    Repuesto,
+    RepuestoProveedor,
+    RepuestoReparacion,
+    Facturacion,
+)
+
+# Register your models here.
+admin.site.register(TipoDireccion)
+admin.site.register(Comuna)
+admin.site.register(Direccion)
+admin.site.register(Taller)
+admin.site.register(TipoMecanico)
+admin.site.register(Mecanico)
+admin.site.register(MecanicoTaller)
+admin.site.register(Cliente)
+admin.site.register(Combustible)
+admin.site.register(Marca)
+admin.site.register(Modelo)
+admin.site.register(TipoVehiculo)
+admin.site.register(Vehiculo)
+admin.site.register(VehiculoCliente)
+admin.site.register(EstadoReparacion)
+admin.site.register(Reparacion)
+admin.site.register(DetalleReparacion)
+admin.site.register(Proveedor)
+admin.site.register(Repuesto)
+admin.site.register(RepuestoProveedor)
+admin.site.register(RepuestoReparacion)
+admin.site.register(Facturacion)

@@ -1,0 +1,47 @@
+[
+    {
+        "model": "mecapp.estadoreparacion",
+        "pk": 1,
+        "fields": {
+            "estado_reparacion": "Ingresado",
+            "habilitado": true,
+            "updated_at": "2025-01-01T00:00:00Z"
+        }
+    },
+    {
+        "model": "mecapp.estadoreparacion",
+        "pk": 2,
+        "fields": {
+            "estado_reparacion": "En Cotización",
+            "habilitado": true,
+            "updated_at": "2025-01-01T00:00:00Z"
+        }
+    },
+    {
+        "model": "mecapp.estadoreparacion",
+        "pk": 3,
+        "fields": {
+            "estado_reparacion": "En Revisión",
+            "habilitado": true,
+            "updated_at": "2025-01-01T00:00:00Z"
+        }
+    },
+    {
+        "model": "mecapp.estadoreparacion",
+        "pk": 4,
+        "fields": {
+            "estado_reparacion": "En Reparación",
+            "habilitado": true,
+            "updated_at": "2025-01-01T00:00:00Z"
+        }
+    },
+    {
+        "model": "mecapp.estadoreparacion",
+        "pk": 5,
+        "fields": {
+            "estado_reparacion": "Entregado",
+            "habilitado": true,
+            "updated_at": "2025-01-01T00:00:00Z"
+        }
+    }
+]

@@ -1,0 +1,692 @@
+[
+    {
+        "model": "mecapp.marca",
+        "pk": 1,
+        "fields": {
+            "nombre_marca": "Toyota",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 2,
+        "fields": {
+            "nombre_marca": "Honda",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 3,
+        "fields": {
+            "nombre_marca": "Nissan",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 4,
+        "fields": {
+            "nombre_marca": "Mazda",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 5,
+        "fields": {
+            "nombre_marca": "Subaru",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 6,
+        "fields": {
+            "nombre_marca": "Mitsubishi",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 7,
+        "fields": {
+            "nombre_marca": "Suzuki",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 8,
+        "fields": {
+            "nombre_marca": "Lexus",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 9,
+        "fields": {
+            "nombre_marca": "Infiniti",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 10,
+        "fields": {
+            "nombre_marca": "Acura",
+            "pais_origen": " Japón",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 11,
+        "fields": {
+            "nombre_marca": "Ford",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 12,
+        "fields": {
+            "nombre_marca": "Chevrolet",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 13,
+        "fields": {
+            "nombre_marca": "Dodge",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 14,
+        "fields": {
+            "nombre_marca": "Tesla",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 15,
+        "fields": {
+            "nombre_marca": "Jeep",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 16,
+        "fields": {
+            "nombre_marca": "Cadillac",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 17,
+        "fields": {
+            "nombre_marca": "GMC",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 18,
+        "fields": {
+            "nombre_marca": "Lincoln",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 19,
+        "fields": {
+            "nombre_marca": "Buick",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 20,
+        "fields": {
+            "nombre_marca": "Chrysler",
+            "pais_origen": " Estados Unidos",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 21,
+        "fields": {
+            "nombre_marca": "Volkswagen",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 22,
+        "fields": {
+            "nombre_marca": "BMW",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 23,
+        "fields": {
+            "nombre_marca": "Mercedes-Benz",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 24,
+        "fields": {
+            "nombre_marca": "Audi",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 25,
+        "fields": {
+            "nombre_marca": "Porsche",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 26,
+        "fields": {
+            "nombre_marca": "Opel",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 27,
+        "fields": {
+            "nombre_marca": "Smart",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 28,
+        "fields": {
+            "nombre_marca": "Maybach",
+            "pais_origen": " Alemania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 29,
+        "fields": {
+            "nombre_marca": "Peugeot",
+            "pais_origen": " Francia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 30,
+        "fields": {
+            "nombre_marca": "Renault",
+            "pais_origen": " Francia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 31,
+        "fields": {
+            "nombre_marca": "Citroën",
+            "pais_origen": " Francia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 32,
+        "fields": {
+            "nombre_marca": "DS Automobiles",
+            "pais_origen": " Francia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 33,
+        "fields": {
+            "nombre_marca": "Bugatti",
+            "pais_origen": " Francia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 34,
+        "fields": {
+            "nombre_marca": "Fiat",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 35,
+        "fields": {
+            "nombre_marca": "Ferrari",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 36,
+        "fields": {
+            "nombre_marca": "Lamborghini",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 37,
+        "fields": {
+            "nombre_marca": "Maserati",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 38,
+        "fields": {
+            "nombre_marca": "Alfa Romeo",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 39,
+        "fields": {
+            "nombre_marca": "Lancia",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 40,
+        "fields": {
+            "nombre_marca": "Pagani",
+            "pais_origen": " Italia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 41,
+        "fields": {
+            "nombre_marca": "Volvo",
+            "pais_origen": " Suecia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 42,
+        "fields": {
+            "nombre_marca": "Saab",
+            "pais_origen": " Suecia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 43,
+        "fields": {
+            "nombre_marca": "Koenigsegg",
+            "pais_origen": " Suecia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 44,
+        "fields": {
+            "nombre_marca": "Hyundai",
+            "pais_origen": " Corea del Sur",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 45,
+        "fields": {
+            "nombre_marca": "Kia",
+            "pais_origen": " Corea del Sur",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 46,
+        "fields": {
+            "nombre_marca": "Genesis",
+            "pais_origen": " Corea del Sur",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 47,
+        "fields": {
+            "nombre_marca": "Daewoo",
+            "pais_origen": " Corea del Sur",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 48,
+        "fields": {
+            "nombre_marca": "Tata",
+            "pais_origen": " India",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 49,
+        "fields": {
+            "nombre_marca": "Mahindra",
+            "pais_origen": " India",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 50,
+        "fields": {
+            "nombre_marca": "Geely",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 51,
+        "fields": {
+            "nombre_marca": "BYD",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 52,
+        "fields": {
+            "nombre_marca": "Changan",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 53,
+        "fields": {
+            "nombre_marca": "Great Wall",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 54,
+        "fields": {
+            "nombre_marca": "NIO",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 55,
+        "fields": {
+            "nombre_marca": "XPeng",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 56,
+        "fields": {
+            "nombre_marca": "Hongqi",
+            "pais_origen": " China",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 57,
+        "fields": {
+            "nombre_marca": "SEAT",
+            "pais_origen": " España",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 58,
+        "fields": {
+            "nombre_marca": "Cupra",
+            "pais_origen": " España",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 59,
+        "fields": {
+            "nombre_marca": "Aston Martin",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 60,
+        "fields": {
+            "nombre_marca": "Jaguar",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 61,
+        "fields": {
+            "nombre_marca": "Land Rover",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 62,
+        "fields": {
+            "nombre_marca": "Mini",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 63,
+        "fields": {
+            "nombre_marca": "Bentley",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 64,
+        "fields": {
+            "nombre_marca": "Rolls-Royce",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 65,
+        "fields": {
+            "nombre_marca": "McLaren",
+            "pais_origen": " Reino Unido",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 66,
+        "fields": {
+            "nombre_marca": "Holden",
+            "pais_origen": " Australia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 67,
+        "fields": {
+            "nombre_marca": "HSV",
+            "pais_origen": " Australia",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 68,
+        "fields": {
+            "nombre_marca": "Dacia",
+            "pais_origen": " Rumania",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    },
+    {
+        "model": "mecapp.marca",
+        "pk": 69,
+        "fields": {
+            "nombre_marca": "Skoda",
+            "pais_origen": " República Checa",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:40:00Z"
+        }
+    }
+]

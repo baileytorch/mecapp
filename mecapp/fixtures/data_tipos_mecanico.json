@@ -1,0 +1,72 @@
+[
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 1,
+        "fields": {
+            "tipo_mecanico": "Mecánica General",
+            "descripcion_tipo_mecanico": "Mantenimiento y reparación de los componentes mecánicos generales. Motor, transmisión y sistemas de lubricación.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 2,
+        "fields": {
+            "tipo_mecanico": "Eléctrico",
+            "descripcion_tipo_mecanico": "Mantenimiento y reparación de sistemas eléctricos y electrónicos. Arranque, carga, iluminación y diagnóstico de fallos electrónicos.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 3,
+        "fields": {
+            "tipo_mecanico": "Transmición",
+            "descripcion_tipo_mecanico": "Reparaciones de sistemas de transmisión.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 4,
+        "fields": {
+            "tipo_mecanico": "Frenos",
+            "descripcion_tipo_mecanico": "Reparación y mantenimiento del sistema de frenos.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 5,
+        "fields": {
+            "tipo_mecanico": "Neumáticos",
+            "descripcion_tipo_mecanico": "Cuidado de neumáticos. Reparación, reemplazo y balanceo.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 6,
+        "fields": {
+            "tipo_mecanico": "Carrocería",
+            "descripcion_tipo_mecanico": "Reparaciones de carrocería. Acabados interiores y exteriores.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    },
+    {
+        "model": "mecapp.tipomecanico",
+        "pk": 7,
+        "fields": {
+            "tipo_mecanico": "Refrigeración",
+            "descripcion_tipo_mecanico": "Mantenimiento y reparación del sistema de enfriamiento del motor.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:15:00Z"
+        }
+    }
+]

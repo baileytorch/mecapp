@@ -1,0 +1,92 @@
+[
+    {
+        "model": "mecapp.combustible",
+        "pk": 1,
+        "fields": {
+            "tipo_combustible": "Gasolina",
+            "descripcion_tipo_combustible": "Obtenido del petróleo crudo, utilizado en motores de combustión con chispa. Se clasifica por su nivel de octanaje, que indica su resistencia a la detonación.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 2,
+        "fields": {
+            "tipo_combustible": "Diésel",
+            "descripcion_tipo_combustible": "Hidrocarburo líquido derivado del petróleo, usado en motores de compresión, más comunes en camiones y autobuses.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 3,
+        "fields": {
+            "tipo_combustible": "Gas Licuado",
+            "descripcion_tipo_combustible": "Una mezcla de propano y butano, alternativa más limpia y económica a la gasolina y el diésel.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 4,
+        "fields": {
+            "tipo_combustible": "Gas Natural",
+            "descripcion_tipo_combustible": "Gas metano en estado gaseoso sometido a alta presión, conocido por su combustión limpia y menor impacto ambiental.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 5,
+        "fields": {
+            "tipo_combustible": "Biodiésel",
+            "descripcion_tipo_combustible": "Combustible de origen vegetal que se mezcla con el diésel convencional, reduciendo las emisiones contaminantes.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 6,
+        "fields": {
+            "tipo_combustible": "Etanol",
+            "descripcion_tipo_combustible": "Tipo de bioalcohol que se mezcla con la gasolina, aumentando su octanaje y mejorando su calidad como combustible.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 7,
+        "fields": {
+            "tipo_combustible": "Electricidad",
+            "descripcion_tipo_combustible": "En los vehículos eléctricos (EVs), se reemplaza el motor de combustión por un motor eléctrico y el tanque de combustible por una batería. Son vehículos cero emisiones.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 8,
+        "fields": {
+            "tipo_combustible": "Hidrógeno",
+            "descripcion_tipo_combustible": "Tecnología futura prometedora, que al utilizar una pila de combustible produce electricidad sin generar más que vapor de agua.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    },
+    {
+        "model": "mecapp.combustible",
+        "pk": 9,
+        "fields": {
+            "tipo_combustible": "Híbrido",
+            "descripcion_tipo_combustible": "Combinan un motor de combustión interna con uno o más motores eléctricos para mejorar la eficiencia y reducir las emisiones.",
+            "habilitado": true,
+            "updated_at": "2025-10-18T11:25:00Z"
+        }
+    }
+]

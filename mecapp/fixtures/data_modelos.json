@@ -1,0 +1,2446 @@
+[
+  {
+    "model": "mecapp.Modelo",
+    "pk": 1,
+    "fields": {
+      "marca": 1,
+      "combustible": 1,
+      "nombre_modelo": "Corolla",
+      "descripcion_modelo": "El Toyota Corolla es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 2,
+    "fields": {
+      "marca": 1,
+      "combustible": 1,
+      "nombre_modelo": "Camry",
+      "descripcion_modelo": "El Toyota Camry es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 3,
+    "fields": {
+      "marca": 1,
+      "combustible": 9,
+      "nombre_modelo": "RAV4",
+      "descripcion_modelo": "El Toyota RAV4 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 4,
+    "fields": {
+      "marca": 1,
+      "combustible": 9,
+      "nombre_modelo": "Prius",
+      "descripcion_modelo": "El Toyota Prius es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 5,
+    "fields": {
+      "marca": 2,
+      "combustible": 1,
+      "nombre_modelo": "Civic",
+      "descripcion_modelo": "El Honda Civic es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 6,
+    "fields": {
+      "marca": 2,
+      "combustible": 1,
+      "nombre_modelo": "Accord",
+      "descripcion_modelo": "El Honda Accord es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 7,
+    "fields": {
+      "marca": 2,
+      "combustible": 9,
+      "nombre_modelo": "CR-V",
+      "descripcion_modelo": "El Honda CR-V es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 8,
+    "fields": {
+      "marca": 2,
+      "combustible": 1,
+      "nombre_modelo": "HR-V",
+      "descripcion_modelo": "El Honda HR-V es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 9,
+    "fields": {
+      "marca": 3,
+      "combustible": 1,
+      "nombre_modelo": "Sentra",
+      "descripcion_modelo": "El Nissan Sentra es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 10,
+    "fields": {
+      "marca": 3,
+      "combustible": 1,
+      "nombre_modelo": "Altima",
+      "descripcion_modelo": "El Nissan Altima es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 11,
+    "fields": {
+      "marca": 3,
+      "combustible": 9,
+      "nombre_modelo": "Rogue",
+      "descripcion_modelo": "El Nissan Rogue es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 12,
+    "fields": {
+      "marca": 3,
+      "combustible": 7,
+      "nombre_modelo": "Leaf",
+      "descripcion_modelo": "El Nissan Leaf es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 13,
+    "fields": {
+      "marca": 4,
+      "combustible": 1,
+      "nombre_modelo": "Mazda3",
+      "descripcion_modelo": "El Mazda Mazda3 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 14,
+    "fields": {
+      "marca": 4,
+      "combustible": 1,
+      "nombre_modelo": "Mazda6",
+      "descripcion_modelo": "El Mazda Mazda6 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 15,
+    "fields": {
+      "marca": 4,
+      "combustible": 1,
+      "nombre_modelo": "CX-5",
+      "descripcion_modelo": "El Mazda CX-5 es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 16,
+    "fields": {
+      "marca": 5,
+      "combustible": 1,
+      "nombre_modelo": "Impreza",
+      "descripcion_modelo": "El Subaru Impreza es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 17,
+    "fields": {
+      "marca": 5,
+      "combustible": 1,
+      "nombre_modelo": "Forester",
+      "descripcion_modelo": "El Subaru Forester es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 18,
+    "fields": {
+      "marca": 5,
+      "combustible": 1,
+      "nombre_modelo": "Outback",
+      "descripcion_modelo": "El Subaru Outback es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 19,
+    "fields": {
+      "marca": 6,
+      "combustible": 1,
+      "nombre_modelo": "Lancer",
+      "descripcion_modelo": "El Mitsubishi Lancer es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 20,
+    "fields": {
+      "marca": 6,
+      "combustible": 9,
+      "nombre_modelo": "Outlander",
+      "descripcion_modelo": "El Mitsubishi Outlander es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 21,
+    "fields": {
+      "marca": 6,
+      "combustible": 1,
+      "nombre_modelo": "Eclipse Cross",
+      "descripcion_modelo": "El Mitsubishi Eclipse Cross es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 22,
+    "fields": {
+      "marca": 7,
+      "combustible": 1,
+      "nombre_modelo": "Swift",
+      "descripcion_modelo": "El Suzuki Swift es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 23,
+    "fields": {
+      "marca": 7,
+      "combustible": 1,
+      "nombre_modelo": "Vitara",
+      "descripcion_modelo": "El Suzuki Vitara es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 24,
+    "fields": {
+      "marca": 7,
+      "combustible": 1,
+      "nombre_modelo": "Jimny",
+      "descripcion_modelo": "El Suzuki Jimny es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 25,
+    "fields": {
+      "marca": 8,
+      "combustible": 9,
+      "nombre_modelo": "RX 350",
+      "descripcion_modelo": "El Lexus RX 350 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 26,
+    "fields": {
+      "marca": 8,
+      "combustible": 9,
+      "nombre_modelo": "ES 300h",
+      "descripcion_modelo": "El Lexus ES 300h es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 27,
+    "fields": {
+      "marca": 8,
+      "combustible": 9,
+      "nombre_modelo": "NX 300",
+      "descripcion_modelo": "El Lexus NX 300 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 28,
+    "fields": {
+      "marca": 9,
+      "combustible": 1,
+      "nombre_modelo": "Q50",
+      "descripcion_modelo": "El Infiniti Q50 es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 29,
+    "fields": {
+      "marca": 9,
+      "combustible": 1,
+      "nombre_modelo": "QX60",
+      "descripcion_modelo": "El Infiniti QX60 es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 30,
+    "fields": {
+      "marca": 9,
+      "combustible": 1,
+      "nombre_modelo": "QX80",
+      "descripcion_modelo": "El Infiniti QX80 es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 31,
+    "fields": {
+      "marca": 10,
+      "combustible": 1,
+      "nombre_modelo": "TLX",
+      "descripcion_modelo": "El Acura TLX es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 32,
+    "fields": {
+      "marca": 10,
+      "combustible": 9,
+      "nombre_modelo": "RDX",
+      "descripcion_modelo": "El Acura RDX es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 33,
+    "fields": {
+      "marca": 10,
+      "combustible": 9,
+      "nombre_modelo": "MDX",
+      "descripcion_modelo": "El Acura MDX es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 34,
+    "fields": {
+      "marca": 11,
+      "combustible": 1,
+      "nombre_modelo": "Focus",
+      "descripcion_modelo": "El Ford Focus es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 35,
+    "fields": {
+      "marca": 11,
+      "combustible": 1,
+      "nombre_modelo": "Mustang",
+      "descripcion_modelo": "El Ford Mustang es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 36,
+    "fields": {
+      "marca": 11,
+      "combustible": 2,
+      "nombre_modelo": "F-150",
+      "descripcion_modelo": "El Ford F-150 es un pickup con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 37,
+    "fields": {
+      "marca": 11,
+      "combustible": 9,
+      "nombre_modelo": "Escape",
+      "descripcion_modelo": "El Ford Escape es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 38,
+    "fields": {
+      "marca": 12,
+      "combustible": 1,
+      "nombre_modelo": "Cruze",
+      "descripcion_modelo": "El Chevrolet Cruze es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 39,
+    "fields": {
+      "marca": 12,
+      "combustible": 1,
+      "nombre_modelo": "Malibu",
+      "descripcion_modelo": "El Chevrolet Malibu es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 40,
+    "fields": {
+      "marca": 12,
+      "combustible": 2,
+      "nombre_modelo": "Silverado",
+      "descripcion_modelo": "El Chevrolet Silverado es un pickup con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 41,
+    "fields": {
+      "marca": 12,
+      "combustible": 7,
+      "nombre_modelo": "Bolt EV",
+      "descripcion_modelo": "El Chevrolet Bolt EV es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 42,
+    "fields": {
+      "marca": 13,
+      "combustible": 1,
+      "nombre_modelo": "Charger",
+      "descripcion_modelo": "El Dodge Charger es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 43,
+    "fields": {
+      "marca": 13,
+      "combustible": 1,
+      "nombre_modelo": "Challenger",
+      "descripcion_modelo": "El Dodge Challenger es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 44,
+    "fields": {
+      "marca": 13,
+      "combustible": 2,
+      "nombre_modelo": "Durango",
+      "descripcion_modelo": "El Dodge Durango es un sedán compacto con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 45,
+    "fields": {
+      "marca": 14,
+      "combustible": 7,
+      "nombre_modelo": "Model S",
+      "descripcion_modelo": "El Tesla Model S es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 46,
+    "fields": {
+      "marca": 14,
+      "combustible": 7,
+      "nombre_modelo": "Model 3",
+      "descripcion_modelo": "El Tesla Model 3 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 47,
+    "fields": {
+      "marca": 14,
+      "combustible": 7,
+      "nombre_modelo": "Model X",
+      "descripcion_modelo": "El Tesla Model X es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 48,
+    "fields": {
+      "marca": 14,
+      "combustible": 7,
+      "nombre_modelo": "Model Y",
+      "descripcion_modelo": "El Tesla Model Y es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 49,
+    "fields": {
+      "marca": 15,
+      "combustible": 1,
+      "nombre_modelo": "Wrangler",
+      "descripcion_modelo": "El Jeep Wrangler es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 50,
+    "fields": {
+      "marca": 15,
+      "combustible": 1,
+      "nombre_modelo": "Cherokee",
+      "descripcion_modelo": "El Jeep Cherokee es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 51,
+    "fields": {
+      "marca": 15,
+      "combustible": 9,
+      "nombre_modelo": "Grand Cherokee",
+      "descripcion_modelo": "El Jeep Grand Cherokee es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 52,
+    "fields": {
+      "marca": 16,
+      "combustible": 1,
+      "nombre_modelo": "CT5",
+      "descripcion_modelo": "El Cadillac CT5 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 53,
+    "fields": {
+      "marca": 16,
+      "combustible": 9,
+      "nombre_modelo": "Escalade",
+      "descripcion_modelo": "El Cadillac Escalade es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 54,
+    "fields": {
+      "marca": 16,
+      "combustible": 7,
+      "nombre_modelo": "Lyriq",
+      "descripcion_modelo": "El Cadillac Lyriq es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 55,
+    "fields": {
+      "marca": 17,
+      "combustible": 2,
+      "nombre_modelo": "Sierra",
+      "descripcion_modelo": "El GMC Sierra es un pickup con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 56,
+    "fields": {
+      "marca": 17,
+      "combustible": 1,
+      "nombre_modelo": "Terrain",
+      "descripcion_modelo": "El GMC Terrain es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 57,
+    "fields": {
+      "marca": 17,
+      "combustible": 9,
+      "nombre_modelo": "Yukon",
+      "descripcion_modelo": "El GMC Yukon es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 58,
+    "fields": {
+      "marca": 18,
+      "combustible": 9,
+      "nombre_modelo": "Nautilus",
+      "descripcion_modelo": "El Lincoln Nautilus es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 59,
+    "fields": {
+      "marca": 18,
+      "combustible": 9,
+      "nombre_modelo": "Aviator",
+      "descripcion_modelo": "El Lincoln Aviator es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 60,
+    "fields": {
+      "marca": 18,
+      "combustible": 9,
+      "nombre_modelo": "Corsair",
+      "descripcion_modelo": "El Lincoln Corsair es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 61,
+    "fields": {
+      "marca": 19,
+      "combustible": 1,
+      "nombre_modelo": "Encore",
+      "descripcion_modelo": "El Buick Encore es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 62,
+    "fields": {
+      "marca": 19,
+      "combustible": 1,
+      "nombre_modelo": "Enclave",
+      "descripcion_modelo": "El Buick Enclave es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 63,
+    "fields": {
+      "marca": 19,
+      "combustible": 9,
+      "nombre_modelo": "Envista",
+      "descripcion_modelo": "El Buick Envista es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 64,
+    "fields": {
+      "marca": 20,
+      "combustible": 1,
+      "nombre_modelo": "300",
+      "descripcion_modelo": "El Chrysler 300 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 65,
+    "fields": {
+      "marca": 20,
+      "combustible": 9,
+      "nombre_modelo": "Pacifica",
+      "descripcion_modelo": "El Chrysler Pacifica es un minivan con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 66,
+    "fields": {
+      "marca": 21,
+      "combustible": 1,
+      "nombre_modelo": "Golf",
+      "descripcion_modelo": "El Volkswagen Golf es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 67,
+    "fields": {
+      "marca": 21,
+      "combustible": 1,
+      "nombre_modelo": "Jetta",
+      "descripcion_modelo": "El Volkswagen Jetta es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 68,
+    "fields": {
+      "marca": 21,
+      "combustible": 1,
+      "nombre_modelo": "Tiguan",
+      "descripcion_modelo": "El Volkswagen Tiguan es un SUV con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 69,
+    "fields": {
+      "marca": 21,
+      "combustible": 7,
+      "nombre_modelo": "ID.4",
+      "descripcion_modelo": "El Volkswagen ID.4 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 70,
+    "fields": {
+      "marca": 22,
+      "combustible": 1,
+      "nombre_modelo": "3 Series",
+      "descripcion_modelo": "El BMW 3 Series es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 71,
+    "fields": {
+      "marca": 22,
+      "combustible": 9,
+      "nombre_modelo": "X5",
+      "descripcion_modelo": "El BMW X5 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 72,
+    "fields": {
+      "marca": 22,
+      "combustible": 7,
+      "nombre_modelo": "i4",
+      "descripcion_modelo": "El BMW i4 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 73,
+    "fields": {
+      "marca": 23,
+      "combustible": 1,
+      "nombre_modelo": "C-Class",
+      "descripcion_modelo": "El Mercedes-Benz C-Class es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 74,
+    "fields": {
+      "marca": 23,
+      "combustible": 1,
+      "nombre_modelo": "E-Class",
+      "descripcion_modelo": "El Mercedes-Benz E-Class es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 75,
+    "fields": {
+      "marca": 23,
+      "combustible": 9,
+      "nombre_modelo": "GLC",
+      "descripcion_modelo": "El Mercedes-Benz GLC es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 76,
+    "fields": {
+      "marca": 23,
+      "combustible": 7,
+      "nombre_modelo": "EQC",
+      "descripcion_modelo": "El Mercedes-Benz EQC es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 77,
+    "fields": {
+      "marca": 24,
+      "combustible": 1,
+      "nombre_modelo": "A3",
+      "descripcion_modelo": "El Audi A3 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 78,
+    "fields": {
+      "marca": 24,
+      "combustible": 1,
+      "nombre_modelo": "A4",
+      "descripcion_modelo": "El Audi A4 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 79,
+    "fields": {
+      "marca": 24,
+      "combustible": 9,
+      "nombre_modelo": "Q5",
+      "descripcion_modelo": "El Audi Q5 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 80,
+    "fields": {
+      "marca": 24,
+      "combustible": 7,
+      "nombre_modelo": "e-tron",
+      "descripcion_modelo": "El Audi e-tron es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 81,
+    "fields": {
+      "marca": 25,
+      "combustible": 1,
+      "nombre_modelo": "911",
+      "descripcion_modelo": "El Porsche 911 es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 82,
+    "fields": {
+      "marca": 25,
+      "combustible": 9,
+      "nombre_modelo": "Cayenne",
+      "descripcion_modelo": "El Porsche Cayenne es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 83,
+    "fields": {
+      "marca": 25,
+      "combustible": 7,
+      "nombre_modelo": "Taycan",
+      "descripcion_modelo": "El Porsche Taycan es un deportivo con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 84,
+    "fields": {
+      "marca": 26,
+      "combustible": 1,
+      "nombre_modelo": "Astra",
+      "descripcion_modelo": "El Opel Astra es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 85,
+    "fields": {
+      "marca": 26,
+      "combustible": 1,
+      "nombre_modelo": "Corsa",
+      "descripcion_modelo": "El Opel Corsa es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 86,
+    "fields": {
+      "marca": 26,
+      "combustible": 9,
+      "nombre_modelo": "Mokka",
+      "descripcion_modelo": "El Opel Mokka es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 87,
+    "fields": {
+      "marca": 27,
+      "combustible": 7,
+      "nombre_modelo": "ForTwo",
+      "descripcion_modelo": "El Smart ForTwo es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 88,
+    "fields": {
+      "marca": 27,
+      "combustible": 7,
+      "nombre_modelo": "ForFour",
+      "descripcion_modelo": "El Smart ForFour es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 89,
+    "fields": {
+      "marca": 28,
+      "combustible": 1,
+      "nombre_modelo": "S 680",
+      "descripcion_modelo": "El Maybach S 680 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 90,
+    "fields": {
+      "marca": 29,
+      "combustible": 1,
+      "nombre_modelo": "208",
+      "descripcion_modelo": "El Peugeot 208 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 91,
+    "fields": {
+      "marca": 29,
+      "combustible": 9,
+      "nombre_modelo": "3008",
+      "descripcion_modelo": "El Peugeot 3008 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 92,
+    "fields": {
+      "marca": 29,
+      "combustible": 7,
+      "nombre_modelo": "e-2008",
+      "descripcion_modelo": "El Peugeot e-2008 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 93,
+    "fields": {
+      "marca": 30,
+      "combustible": 1,
+      "nombre_modelo": "Clio",
+      "descripcion_modelo": "El Renault Clio es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 94,
+    "fields": {
+      "marca": 30,
+      "combustible": 1,
+      "nombre_modelo": "Megane",
+      "descripcion_modelo": "El Renault Megane es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 95,
+    "fields": {
+      "marca": 30,
+      "combustible": 9,
+      "nombre_modelo": "Captur",
+      "descripcion_modelo": "El Renault Captur es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 96,
+    "fields": {
+      "marca": 30,
+      "combustible": 7,
+      "nombre_modelo": "Zoe",
+      "descripcion_modelo": "El Renault Zoe es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 97,
+    "fields": {
+      "marca": 31,
+      "combustible": 1,
+      "nombre_modelo": "C3",
+      "descripcion_modelo": "El Citroën C3 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 98,
+    "fields": {
+      "marca": 31,
+      "combustible": 9,
+      "nombre_modelo": "C4",
+      "descripcion_modelo": "El Citroën C4 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 99,
+    "fields": {
+      "marca": 31,
+      "combustible": 7,
+      "nombre_modelo": "ë-C4",
+      "descripcion_modelo": "El Citroën ë-C4 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 100,
+    "fields": {
+      "marca": 32,
+      "combustible": 9,
+      "nombre_modelo": "DS3",
+      "descripcion_modelo": "El DS Automobiles DS3 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 101,
+    "fields": {
+      "marca": 32,
+      "combustible": 9,
+      "nombre_modelo": "DS4",
+      "descripcion_modelo": "El DS Automobiles DS4 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 102,
+    "fields": {
+      "marca": 32,
+      "combustible": 9,
+      "nombre_modelo": "DS7",
+      "descripcion_modelo": "El DS Automobiles DS7 es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 103,
+    "fields": {
+      "marca": 33,
+      "combustible": 1,
+      "nombre_modelo": "Chiron",
+      "descripcion_modelo": "El Bugatti Chiron es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 104,
+    "fields": {
+      "marca": 33,
+      "combustible": 1,
+      "nombre_modelo": "Veyron",
+      "descripcion_modelo": "El Bugatti Veyron es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 105,
+    "fields": {
+      "marca": 34,
+      "combustible": 1,
+      "nombre_modelo": "500",
+      "descripcion_modelo": "El Fiat 500 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 106,
+    "fields": {
+      "marca": 34,
+      "combustible": 1,
+      "nombre_modelo": "Panda",
+      "descripcion_modelo": "El Fiat Panda es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 107,
+    "fields": {
+      "marca": 34,
+      "combustible": 1,
+      "nombre_modelo": "Tipo",
+      "descripcion_modelo": "El Fiat Tipo es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 108,
+    "fields": {
+      "marca": 35,
+      "combustible": 1,
+      "nombre_modelo": "488",
+      "descripcion_modelo": "El Ferrari 488 es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 109,
+    "fields": {
+      "marca": 35,
+      "combustible": 1,
+      "nombre_modelo": "Roma",
+      "descripcion_modelo": "El Ferrari Roma es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 110,
+    "fields": {
+      "marca": 35,
+      "combustible": 9,
+      "nombre_modelo": "SF90 Stradale",
+      "descripcion_modelo": "El Ferrari SF90 Stradale es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 111,
+    "fields": {
+      "marca": 36,
+      "combustible": 1,
+      "nombre_modelo": "Huracán",
+      "descripcion_modelo": "El Lamborghini Huracán es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 112,
+    "fields": {
+      "marca": 36,
+      "combustible": 1,
+      "nombre_modelo": "Aventador",
+      "descripcion_modelo": "El Lamborghini Aventador es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 113,
+    "fields": {
+      "marca": 36,
+      "combustible": 9,
+      "nombre_modelo": "Urus",
+      "descripcion_modelo": "El Lamborghini Urus es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 114,
+    "fields": {
+      "marca": 37,
+      "combustible": 1,
+      "nombre_modelo": "Ghibli",
+      "descripcion_modelo": "El Maserati Ghibli es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 115,
+    "fields": {
+      "marca": 37,
+      "combustible": 9,
+      "nombre_modelo": "Levante",
+      "descripcion_modelo": "El Maserati Levante es un minivan con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 116,
+    "fields": {
+      "marca": 37,
+      "combustible": 1,
+      "nombre_modelo": "GranTurismo",
+      "descripcion_modelo": "El Maserati GranTurismo es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 117,
+    "fields": {
+      "marca": 38,
+      "combustible": 1,
+      "nombre_modelo": "Giulia",
+      "descripcion_modelo": "El Alfa Romeo Giulia es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 118,
+    "fields": {
+      "marca": 38,
+      "combustible": 1,
+      "nombre_modelo": "Stelvio",
+      "descripcion_modelo": "El Alfa Romeo Stelvio es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 119,
+    "fields": {
+      "marca": 39,
+      "combustible": 1,
+      "nombre_modelo": "Ypsilon",
+      "descripcion_modelo": "El Lancia Ypsilon es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 120,
+    "fields": {
+      "marca": 40,
+      "combustible": 1,
+      "nombre_modelo": "Huayra",
+      "descripcion_modelo": "El Pagani Huayra es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 121,
+    "fields": {
+      "marca": 40,
+      "combustible": 1,
+      "nombre_modelo": "Zonda",
+      "descripcion_modelo": "El Pagani Zonda es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 122,
+    "fields": {
+      "marca": 41,
+      "combustible": 9,
+      "nombre_modelo": "XC40",
+      "descripcion_modelo": "El Volvo XC40 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 123,
+    "fields": {
+      "marca": 41,
+      "combustible": 9,
+      "nombre_modelo": "XC60",
+      "descripcion_modelo": "El Volvo XC60 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 124,
+    "fields": {
+      "marca": 41,
+      "combustible": 9,
+      "nombre_modelo": "XC90",
+      "descripcion_modelo": "El Volvo XC90 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 125,
+    "fields": {
+      "marca": 42,
+      "combustible": 1,
+      "nombre_modelo": "9-3",
+      "descripcion_modelo": "El Saab 9-3 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 126,
+    "fields": {
+      "marca": 42,
+      "combustible": 1,
+      "nombre_modelo": "9-5",
+      "descripcion_modelo": "El Saab 9-5 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 127,
+    "fields": {
+      "marca": 43,
+      "combustible": 1,
+      "nombre_modelo": "Agera",
+      "descripcion_modelo": "El Koenigsegg Agera es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 128,
+    "fields": {
+      "marca": 43,
+      "combustible": 1,
+      "nombre_modelo": "Jesko",
+      "descripcion_modelo": "El Koenigsegg Jesko es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 129,
+    "fields": {
+      "marca": 44,
+      "combustible": 1,
+      "nombre_modelo": "Elantra",
+      "descripcion_modelo": "El Hyundai Elantra es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 130,
+    "fields": {
+      "marca": 44,
+      "combustible": 9,
+      "nombre_modelo": "Tucson",
+      "descripcion_modelo": "El Hyundai Tucson es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 131,
+    "fields": {
+      "marca": 44,
+      "combustible": 7,
+      "nombre_modelo": "Kona Electric",
+      "descripcion_modelo": "El Hyundai Kona Electric es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 132,
+    "fields": {
+      "marca": 45,
+      "combustible": 1,
+      "nombre_modelo": "Rio",
+      "descripcion_modelo": "El Kia Rio es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 133,
+    "fields": {
+      "marca": 45,
+      "combustible": 9,
+      "nombre_modelo": "Sportage",
+      "descripcion_modelo": "El Kia Sportage es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 134,
+    "fields": {
+      "marca": 45,
+      "combustible": 7,
+      "nombre_modelo": "EV6",
+      "descripcion_modelo": "El Kia EV6 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 135,
+    "fields": {
+      "marca": 46,
+      "combustible": 1,
+      "nombre_modelo": "G70",
+      "descripcion_modelo": "El Genesis G70 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 136,
+    "fields": {
+      "marca": 46,
+      "combustible": 9,
+      "nombre_modelo": "GV80",
+      "descripcion_modelo": "El Genesis GV80 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 137,
+    "fields": {
+      "marca": 47,
+      "combustible": 1,
+      "nombre_modelo": "Lanos",
+      "descripcion_modelo": "El Daewoo Lanos es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 138,
+    "fields": {
+      "marca": 47,
+      "combustible": 1,
+      "nombre_modelo": "Matiz",
+      "descripcion_modelo": "El Daewoo Matiz es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 139,
+    "fields": {
+      "marca": 48,
+      "combustible": 9,
+      "nombre_modelo": "Nexon",
+      "descripcion_modelo": "El Tata Nexon es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 140,
+    "fields": {
+      "marca": 48,
+      "combustible": 2,
+      "nombre_modelo": "Safari",
+      "descripcion_modelo": "El Tata Safari es un sedán compacto con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 141,
+    "fields": {
+      "marca": 49,
+      "combustible": 2,
+      "nombre_modelo": "Scorpio",
+      "descripcion_modelo": "El Mahindra Scorpio es un sedán compacto con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 142,
+    "fields": {
+      "marca": 49,
+      "combustible": 2,
+      "nombre_modelo": "Thar",
+      "descripcion_modelo": "El Mahindra Thar es un sedán compacto con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 143,
+    "fields": {
+      "marca": 50,
+      "combustible": 1,
+      "nombre_modelo": "Coolray",
+      "descripcion_modelo": "El Geely Coolray es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 144,
+    "fields": {
+      "marca": 50,
+      "combustible": 9,
+      "nombre_modelo": "Atlas",
+      "descripcion_modelo": "El Geely Atlas es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 145,
+    "fields": {
+      "marca": 51,
+      "combustible": 7,
+      "nombre_modelo": "Atto 3",
+      "descripcion_modelo": "El BYD Atto 3 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 146,
+    "fields": {
+      "marca": 51,
+      "combustible": 7,
+      "nombre_modelo": "Seal",
+      "descripcion_modelo": "El BYD Seal es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 147,
+    "fields": {
+      "marca": 51,
+      "combustible": 7,
+      "nombre_modelo": "Han",
+      "descripcion_modelo": "El BYD Han es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 148,
+    "fields": {
+      "marca": 52,
+      "combustible": 1,
+      "nombre_modelo": "CS35 Plus",
+      "descripcion_modelo": "El Changan CS35 Plus es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 149,
+    "fields": {
+      "marca": 52,
+      "combustible": 9,
+      "nombre_modelo": "UNI-K",
+      "descripcion_modelo": "El Changan UNI-K es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 150,
+    "fields": {
+      "marca": 53,
+      "combustible": 9,
+      "nombre_modelo": "Haval H6",
+      "descripcion_modelo": "El Great Wall Haval H6 es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 151,
+    "fields": {
+      "marca": 53,
+      "combustible": 2,
+      "nombre_modelo": "Poer",
+      "descripcion_modelo": "El Great Wall Poer es un pickup con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 152,
+    "fields": {
+      "marca": 54,
+      "combustible": 7,
+      "nombre_modelo": "ES6",
+      "descripcion_modelo": "El NIO ES6 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 153,
+    "fields": {
+      "marca": 54,
+      "combustible": 7,
+      "nombre_modelo": "ET7",
+      "descripcion_modelo": "El NIO ET7 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 154,
+    "fields": {
+      "marca": 55,
+      "combustible": 7,
+      "nombre_modelo": "P7",
+      "descripcion_modelo": "El XPeng P7 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 155,
+    "fields": {
+      "marca": 55,
+      "combustible": 7,
+      "nombre_modelo": "G9",
+      "descripcion_modelo": "El XPeng G9 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 156,
+    "fields": {
+      "marca": 56,
+      "combustible": 1,
+      "nombre_modelo": "H9",
+      "descripcion_modelo": "El Hongqi H9 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 157,
+    "fields": {
+      "marca": 56,
+      "combustible": 7,
+      "nombre_modelo": "E-HS9",
+      "descripcion_modelo": "El Hongqi E-HS9 es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 158,
+    "fields": {
+      "marca": 57,
+      "combustible": 1,
+      "nombre_modelo": "Ibiza",
+      "descripcion_modelo": "El SEAT Ibiza es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 159,
+    "fields": {
+      "marca": 57,
+      "combustible": 1,
+      "nombre_modelo": "Leon",
+      "descripcion_modelo": "El SEAT Leon es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 160,
+    "fields": {
+      "marca": 57,
+      "combustible": 1,
+      "nombre_modelo": "Ateca",
+      "descripcion_modelo": "El SEAT Ateca es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 161,
+    "fields": {
+      "marca": 58,
+      "combustible": 9,
+      "nombre_modelo": "Formentor",
+      "descripcion_modelo": "El Cupra Formentor es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 162,
+    "fields": {
+      "marca": 58,
+      "combustible": 7,
+      "nombre_modelo": "Born",
+      "descripcion_modelo": "El Cupra Born es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 163,
+    "fields": {
+      "marca": 59,
+      "combustible": 1,
+      "nombre_modelo": "DB11",
+      "descripcion_modelo": "El Aston Martin DB11 es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 164,
+    "fields": {
+      "marca": 59,
+      "combustible": 1,
+      "nombre_modelo": "Vantage",
+      "descripcion_modelo": "El Aston Martin Vantage es un minivan con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 165,
+    "fields": {
+      "marca": 59,
+      "combustible": 9,
+      "nombre_modelo": "DBX",
+      "descripcion_modelo": "El Aston Martin DBX es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 166,
+    "fields": {
+      "marca": 60,
+      "combustible": 1,
+      "nombre_modelo": "XF",
+      "descripcion_modelo": "El Jaguar XF es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 167,
+    "fields": {
+      "marca": 60,
+      "combustible": 9,
+      "nombre_modelo": "F-Pace",
+      "descripcion_modelo": "El Jaguar F-Pace es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 168,
+    "fields": {
+      "marca": 60,
+      "combustible": 7,
+      "nombre_modelo": "I-Pace",
+      "descripcion_modelo": "El Jaguar I-Pace es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 169,
+    "fields": {
+      "marca": 61,
+      "combustible": 2,
+      "nombre_modelo": "Defender",
+      "descripcion_modelo": "El Land Rover Defender es un SUV con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 170,
+    "fields": {
+      "marca": 61,
+      "combustible": 9,
+      "nombre_modelo": "Discovery",
+      "descripcion_modelo": "El Land Rover Discovery es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 171,
+    "fields": {
+      "marca": 61,
+      "combustible": 9,
+      "nombre_modelo": "Range Rover",
+      "descripcion_modelo": "El Land Rover Range Rover es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 172,
+    "fields": {
+      "marca": 62,
+      "combustible": 1,
+      "nombre_modelo": "Cooper",
+      "descripcion_modelo": "El Mini Cooper es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 173,
+    "fields": {
+      "marca": 62,
+      "combustible": 9,
+      "nombre_modelo": "Countryman",
+      "descripcion_modelo": "El Mini Countryman es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 174,
+    "fields": {
+      "marca": 62,
+      "combustible": 7,
+      "nombre_modelo": "Electric",
+      "descripcion_modelo": "El Mini Electric es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 175,
+    "fields": {
+      "marca": 63,
+      "combustible": 1,
+      "nombre_modelo": "Continental GT",
+      "descripcion_modelo": "El Bentley Continental GT es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 176,
+    "fields": {
+      "marca": 63,
+      "combustible": 9,
+      "nombre_modelo": "Bentayga",
+      "descripcion_modelo": "El Bentley Bentayga es un sedán compacto con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 177,
+    "fields": {
+      "marca": 64,
+      "combustible": 1,
+      "nombre_modelo": "Phantom",
+      "descripcion_modelo": "El Rolls-Royce Phantom es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 178,
+    "fields": {
+      "marca": 64,
+      "combustible": 1,
+      "nombre_modelo": "Ghost",
+      "descripcion_modelo": "El Rolls-Royce Ghost es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 179,
+    "fields": {
+      "marca": 64,
+      "combustible": 7,
+      "nombre_modelo": "Spectre",
+      "descripcion_modelo": "El Rolls-Royce Spectre es un sedán compacto con motor de electricidad, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 180,
+    "fields": {
+      "marca": 65,
+      "combustible": 1,
+      "nombre_modelo": "720S",
+      "descripcion_modelo": "El McLaren 720S es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 181,
+    "fields": {
+      "marca": 65,
+      "combustible": 9,
+      "nombre_modelo": "Artura",
+      "descripcion_modelo": "El McLaren Artura es un deportivo con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 182,
+    "fields": {
+      "marca": 66,
+      "combustible": 1,
+      "nombre_modelo": "Commodore",
+      "descripcion_modelo": "El Holden Commodore es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 183,
+    "fields": {
+      "marca": 66,
+      "combustible": 2,
+      "nombre_modelo": "Colorado",
+      "descripcion_modelo": "El Holden Colorado es un pickup con motor de diésel, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 184,
+    "fields": {
+      "marca": 67,
+      "combustible": 1,
+      "nombre_modelo": "GTSR",
+      "descripcion_modelo": "El HSV GTSR es un deportivo con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 2,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 185,
+    "fields": {
+      "marca": 68,
+      "combustible": 1,
+      "nombre_modelo": "Duster",
+      "descripcion_modelo": "El Dacia Duster es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 186,
+    "fields": {
+      "marca": 68,
+      "combustible": 1,
+      "nombre_modelo": "Sandero",
+      "descripcion_modelo": "El Dacia Sandero es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 187,
+    "fields": {
+      "marca": 69,
+      "combustible": 1,
+      "nombre_modelo": "Octavia",
+      "descripcion_modelo": "El Skoda Octavia es un sedán compacto con motor de gasolina, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "mecapp.Modelo",
+    "pk": 188,
+    "fields": {
+      "marca": 69,
+      "combustible": 9,
+      "nombre_modelo": "Kodiaq",
+      "descripcion_modelo": "El Skoda Kodiaq es un SUV con motor de híbrido, diseñado para ofrecer un equilibrio entre desempeño, confort y durabilidad.",
+      "puertas": 4,
+      "habilitado": true,
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  }
+]
